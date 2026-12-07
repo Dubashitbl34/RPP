@@ -1,7 +1,7 @@
 import streamlit as st
 
 
-def apply_custom_design():
+def design():
     st.markdown("""
     <style>
     /* Основа */
@@ -115,7 +115,7 @@ def apply_custom_design():
     """, unsafe_allow_html=True)
 
 
-def render_welcome_screen():
+def welcome():
     st.html("""
     <div class="welcome-box">
         <div class="welcome-title">
